@@ -1,3 +1,136 @@
 {
-  "tables": []
+  "tables": [
+    {
+      "id": "t47Md7Ljjoi",
+      "sdkName": "playerProfiles",
+      "name": "Player Profiles",
+      "primaryFieldId": "f3857idAPUv",
+      "fields": [
+        {
+          "id": "f3857idAPUv",
+          "sdkName": "callsign",
+          "definition": {
+            "name": "Callsign",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fguwG58HsUo",
+          "sdkName": "player",
+          "definition": {
+            "name": "Player",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "f98ZTp3SUSm",
+          "sdkName": "credits",
+          "definition": {
+            "name": "Credits",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fdHrb1qe9JZ",
+          "sdkName": "ownedWeapons",
+          "definition": {
+            "name": "Owned Weapons",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fgB9MVLEMVk",
+          "sdkName": "equippedWeapon",
+          "definition": {
+            "name": "Equipped Weapon",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "f9MRZq41oXG",
+          "sdkName": "matches",
+          "definition": {
+            "name": "Matches",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fcJwUzaxb9b",
+          "sdkName": "wins",
+          "definition": {
+            "name": "Wins",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fsm6n55ZgxQ",
+          "sdkName": "frags",
+          "definition": {
+            "name": "Frags",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fgej9UMhQvN",
+          "sdkName": "deaths",
+          "definition": {
+            "name": "Deaths",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fh9puP5xbnj",
+          "sdkName": "bestStreak",
+          "definition": {
+            "name": "Best Streak",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "ffK4nUujbws",
+          "sdkName": "settings",
+          "definition": {
+            "name": "Settings",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    }
+  ]
 }
